@@ -1,0 +1,43 @@
+{
+  "name": "react-vite-tailwind",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:compile": "esbuild electron/main.ts electron/preload.ts --bundle --platform=node --format=cjs --target=node20 --external:electron --outdir=electron-dist --out-extension:.js=.cjs",
+    "electron:typecheck": "tsc -p tsconfig.electron.json",
+    "electron:start": "npm run build && npm run electron:compile && electron .",
+    "electron:dev": "npm run electron:compile && node electron/dev.mjs",
+    "dist:win": "npm run build && npm run electron:compile && electron-builder --win",
+    "dist:mac": "npm run build && npm run electron:compile && electron-builder --mac",
+    "dist:linux": "npm run build && npm run electron:compile && electron-builder --linux"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "clsx": "2.1.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "electron": "^41.7.1",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vite-plugin-singlefile": "2.3.0"
+  },
+  "main": "electron-dist/main.cjs",
+  "description": "JD Carnes · Cortes Finos TIF 587 — sitio web y aplicación de escritorio (React + TypeScript + Tailwind + Electron)",
+  "author": "JD Carnes",
+  "productName": "JD Carnes"
+}

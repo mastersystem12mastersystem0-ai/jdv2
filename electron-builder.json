@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "mx.jdcarnes.desktop",
+  "productName": "JD Carnes",
+  "copyright": "© 2026 JD Carnes · Cortes Finos TIF 587",
+  "directories": {
+    "output": "release",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist/**/*",
+    "electron-dist/**/*",
+    "package.json"
+  ],
+  "asar": true,
+  "compression": "maximum",
+  "win": {
+    "target": [
+      { "target": "nsis", "arch": ["x64"] }
+    ],
+    "artifactName": "JD-Carnes-Setup-${version}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "JD Carnes"
+  },
+  "mac": {
+    "target": ["dmg"],
+    "category": "public.app-category.food-and-drink",
+    "artifactName": "JD-Carnes-${version}.${ext}"
+  },
+  "linux": {
+    "target": ["AppImage"],
+    "category": "Office",
+    "artifactName": "JD-Carnes-${version}.${ext}"
+  },
+  "publish": null
+}

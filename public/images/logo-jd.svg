@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" role="img" aria-label="JD Carnes — Desde 1952">
+  <rect width="1000" height="220" rx="14" fill="#FFFFFF"/>
+  <circle cx="196" cy="120" r="85" fill="none" stroke="#B81C1C" stroke-width="18"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-style="italic" fill="#B81C1C">
+    <text x="150" y="137" font-size="112" transform="rotate(-8 182 118)">J</text>
+    <text x="186" y="177" font-size="112" transform="rotate(-8 222 140)" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">D</text>
+  </g>
+  <text x="310" y="133" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="104" fill="#111111" textLength="670" lengthAdjust="spacingAndGlyphs">JD CARNES</text>
+  <path d="M315 173 H505 M785 173 H980" stroke="#B81C1C" stroke-width="6" stroke-linecap="square"/>
+  <text x="645" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="27" letter-spacing="1.5" fill="#111111" textLength="232" lengthAdjust="spacingAndGlyphs">DESDE 1952</text>
+</svg>

@@ -1,0 +1,8 @@
+# JD Carnes · https://jdcarnes.com
+User-agent: *
+Allow: /
+
+# Bloquea rutas internas de compilación si alguna vez se publican
+Disallow: /scripts/
+
+Sitemap: https://jdcarnes.com/sitemap.xml
